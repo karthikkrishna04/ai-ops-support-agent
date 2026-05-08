@@ -1,0 +1,7 @@
+ticket_id,user_id,message
+TCK-001,U1001,"My BTC deposit is not showing in my wallet after 20 minutes."
+TCK-002,U1002,"My INR withdrawal failed and the money has not returned."
+TCK-003,U1003,"My KYC is rejected again. Please help me complete verification."
+TCK-004,U1004,"I placed a market order and the final amount looks different than expected."
+TCK-005,U1005,"I cannot access my account after changing my phone number."
+
